@@ -1,6 +1,6 @@
 from datetime import datetime, timezone
 import logging
-from typing import Optional
+from typing import Any, Optional
 from uuid import UUID
 
 from fastapi import Depends
